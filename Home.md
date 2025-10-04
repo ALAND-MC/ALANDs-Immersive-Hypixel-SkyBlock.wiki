@@ -16,7 +16,7 @@
 
 * To inspect or spin/do tricks with your weapon on 1.21.5, hold down the scroll wheel or MMB button. On 1.21.8, hold the "G" key.
 
-* To change time/weather, tap the "Right Control" key. If you can't find it, go to Settings ➞ Controls ➞ Keybinds ➞ Find the keybind for LocalTime or Client Time to open the time and gui menu.
+* To change time/weather, tap the "Right Control" key. If you can't find it, go to Settings ➞ Controls ➞ Keybinds ➞ Find the keybind for LocalTime or Client Time to open the gui menu.
 
 * To get animated eyes, disable the Detailed Animations resource pack and enable the Detailed Animations x Just Expressions one, and then follow this linked guide. Guide: https://www.youtube.com/watch?v=S483mATaL2c
 
