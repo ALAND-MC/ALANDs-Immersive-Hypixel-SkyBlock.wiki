@@ -24,7 +24,7 @@
 
 * You can use the number keybinds to swap armor sets in wardrobe, and even upgrade Chocolate Factory workers.
 
-* The BetterF3 mod was configured in a way to be as minimal as possible. If you want it to have more modules, you'll have to go to delete the config file to reset it. `%appdata% -> PrismLauncher -> instances -> ALAND's Optimized Hypixel SkyBlock 1.21.x -> .minecraft -> config -> Delete betterf3.json`
+* The BetterF3 mod was configured in a way to be as minimal as possible. If you want it to have more modules, you'll have to go delete the config file to reset it. `%appdata% -> PrismLauncher -> instances -> ALAND's Optimized Hypixel SkyBlock 1.21.x -> .minecraft -> config -> Delete betterf3.json`
 
 * If you play on a potato, try disabling some/all resource packs, deleting the Roughly Enough Items and REI Search Bar Calculations mod, and further lowering your graphical settings. P.S. Lag during game startup is to be expected, just give it a minute or two to load everything.
 
