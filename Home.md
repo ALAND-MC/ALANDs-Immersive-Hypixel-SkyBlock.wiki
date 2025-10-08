@@ -14,7 +14,7 @@
 
 * Tap the "R" key to repeat the most recent fusion in the fusion machine, and "T" to confirm it. This allows for very fast fusing!
 
-* To inspect or spin/do tricks with your weapon.
+* To inspect or spin/do tricks with your weapon, hold the MMB button on your mouse.
 
 * To change time/weather, tap the "Right Control" key. If you can't find it, go to Settings ➞ Controls ➞ Keybinds ➞ Find the keybind for LocalTime or Client Time to open the gui menu.
 
