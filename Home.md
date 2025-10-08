@@ -1,8 +1,8 @@
 # Tips & Useful Info
 
-* Tap the "Delete" key or type **/firmament macros** to open the command macros/keybinds menu. You can add/change any that you want.
+* Type **/firmament macros** to open the command macros/keybinds menu. You can add/change any that you want.
 
-* Tap the "Y" key or type **/firmament sendcoords** to put up a waypoint for others to see.
+* Tap the ";" key or type **/firmament sendcoords** to put up a waypoint for others to see.
 
 * Tap the "G" key to look up the hovered item on ah/bz.
 
@@ -14,7 +14,7 @@
 
 * Tap the "R" key to repeat the most recent fusion in the fusion machine, and "T" to confirm it. This allows for very fast fusing!
 
-* To inspect or spin/do tricks with your weapon on 1.21.5, hold down the scroll wheel or MMB button. On 1.21.8, hold the "G" key.
+* To inspect or spin/do tricks with your weapon.
 
 * To change time/weather, tap the "Right Control" key. If you can't find it, go to Settings ➞ Controls ➞ Keybinds ➞ Find the keybind for LocalTime or Client Time to open the gui menu.
 
