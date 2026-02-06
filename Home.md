@@ -30,9 +30,11 @@
 
 * Tap the "Z" key to undo actions taken by the Block Zapper. (useful if you made a mistake)
 
-* Tap the "B" key while hovering over an item, then hover over another item in your hotbar and tap it again to set up a slot bind. To activate this slot bind//quick swap, hover over any of the two items and shift click it. (very useful in many cases, especially in Dungeons)
+* Tap the "B" key while hovering over an item, then hover over another item in your hotbar and tap it again to set up a slot bind. To activate this slot bind//quick swap, hover over any of the two items and Shift Click it. (very useful in many cases, especially in Dungeons)
 
 * Tap the "Right ALT" key to open the personal notebook. (useful for writing notes, todos, and coordinates)
+
+* Tap the "X" key to quickly accept Trevor the Trapper's tasks and warp back to him while in the Mushroom Desert. (useful for grinding Pelts)
 
 * You can use the "WASD" keys to play the Snake/PlantBoy Advance game. (better than mouse clicks for more control)
 
@@ -40,15 +42,15 @@
 
 * You can hold the "Left ALT" key to peek at the chat and use the Scroll Wheel to scroll up while being able to move. (make sure to scroll back down or it will stay scrolled up)
 
-* To get animated eyes while using Detailed Animations, disable the Detailed Animations resource pack and enable the Detailed Animations x Just Expressions one, and then follow [this](https://www.youtube.com/watch?v=S483mATaL2c) guide.
+* To get animated eyes while using Detailed Animations, disable the Detailed Animations resource pack and enable the Detailed Animations x Just Expressions one, then follow [this](https://www.youtube.com/watch?v=S483mATaL2c) guide.
 
-* To get animated eyes while using Fresh Animations Player Extensions, enable the "FA+Player-vJE" resource pack on top, and then follow [this](https://www.youtube.com/watch?v=S483mATaL2c) guide.
+* To get animated eyes while using Fresh Animations Player Extensions, enable the "FA+Player-vJE" resource pack on top, then follow [this](https://www.youtube.com/watch?v=S483mATaL2c) guide.
 
 * Tap the "Right Shift" key to open the emote wheel. (there are 80 emotes to have fun with, other modpack users can also see your emotes)
 
-* Tap the number keybinds to swap armor sets in wardrobe, and even upgrade Chocolate Factory workers. (useful for quickly swapping sets or upgrading factory workers)
+* Tap the number keys to swap armor sets in the Wardrobe and upgrade Chocolate Factory workers. (useful for quickly swapping sets or upgrading factory workers)
 
-* Tap the "A" and "D" key to switch pages in the wardrobe and pets menus. (useful for quickly accessing sets and pets)
+* Tap the "A" and "D" keys to switch pages in the Wardrobe and Pets menus. (useful for quickly accessing sets and pets)
 
 * The BetterF3 mod was configured in a way to be as minimal as possible. If you want it to have more modules, you'll have to go delete the config file to reset it. `%appdata% ➞ PrismLauncher ➞ instances ➞ ALAND's Immersive Hypixel SkyBlock 1.21.x ➞ .minecraft ➞ config ➞ Delete betterf3.json`
 
@@ -62,4 +64,4 @@
 
 * You can delete the config file of any mod in the modpack's "config" folder and replace it with your own. This way, you can transfer your own SkyHanni/Skyblocker/other settings over.
 
-* You can join the [Discord](https://discord.gg/J6E8PDdeZj) server and ping me if you have any questions/feedback/issues.
+* You can join our [Discord](https://discord.gg/J6E8PDdeZj) community and ping us if you have any questions/feedback/issues.
