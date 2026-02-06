@@ -1,36 +1,62 @@
 # Tips & Useful Info
 
-* Type **/firmament macros** to open the command macros/keybinds menu. You can add/change any that you want.
+* Type **/firmament macros** to open the command macros/keybinds menu. You can add/remove any that you want. (very useful to access menus/warps without having to type)
 
-* Tap the ";" key or type **/firmament sendcoords** to put up a waypoint for others to see.
+* Tap the ";" key or type **/firmament sendcoords** to put up a waypoint for others to see. (very useful to let others know where you are)
 
-* Tap the "G" key to look up the hovered item on ah/bz.
+* Tap the "G" key while hovering over an item with your mouse to look it up on ah/bz. Works for the Museum Overlay too! (very useful for when you want to buy/sell something or just look up the price)
 
-* When in your Garden, tap the "Right Shift" key to warp to a plot with a pest to kill them quickly.
+* Tap the "X" key to quickly warp to a plot with a pest in the Garden. (very useful for killing pests quickly)
 
-* When using the Ancestral Spade, tap the "TAB" key to warp to the nearest spot relative to the waypoint.
+* Tap the "V" key to quickly set your spawn/home in the Garden. (use this while farming before warping to kill pests to get back to farming quickly)
 
-* Tap the "F" key to fill your inventory with the hovered item from sacks.
+* Tap the "B" key to quickly warp back to your spawn/home you just set in the Garden via the keybind above. (especially useful when you're in a contest or just farming)
 
-* Tap the "R" key to repeat the most recent fusion in the fusion machine, and "T" to confirm it. This allows for very fast fusing!
+* Tap the "N" key to warp to your Barn while in the Garden. (serves as a backup keybind if you've set your home elsewhere in the Garden)
 
-* To inspect or spin/do tricks with your weapon, hold the MMB button on your mouse.
+* Tap the "R" key to warp to a waypoint when doing the Mythological Ritual. (useful to get around quick -- can be changed in Options -> Controls -> Keybinds)
 
-* To change time/weather, tap the "Right Control" key. If you can't find it, go to Settings ➞ Controls ➞ Keybinds ➞ Find the keybind for LocalTime or Client Time to open the gui menu.
+* Tap the "F" key to warp to a rare mob when doing the Mythological Ritual. (useful for lootsharing Diana parties -- can be changed in Options -> Controls -> Keybinds)
 
-* To get animated eyes, disable the Detailed Animations resource pack and enable the Detailed Animations x Just Expressions one, and then follow this linked guide. Guide: https://www.youtube.com/watch?v=S483mATaL2c
+* Tap the "R" key to quickly answer incoming Abiphone calls. (especially useful for Hoppity)
 
-* Tap the "Left Alt" key to open the emote wheel. To change this keybind, go to Settings ➞ Controls ➞ Keybinds ➞ Find the keybind for Emotecraft's emote wheel.
+* Tap the "F" key while hovering over an item with your mouse to fill your inventory with that item from sacks. (useful for general cases)
 
-* You can use the number keybinds to swap armor sets in wardrobe, and even upgrade Chocolate Factory workers.
+* Tap the "R" key to repeat the most recent fusion in the fusion machine, and "T" to confirm it. (this allows for very fast fusing)
 
-* The BetterF3 mod was configured in a way to be as minimal as possible. If you want it to have more modules, you'll have to go delete the config file to reset it. `%appdata% -> PrismLauncher -> instances -> ALAND's Optimized Hypixel SkyBlock 1.21.x -> .minecraft -> config -> Delete betterf3.json`
+* Hold the "F" key to inspect/do tricks with your weapon/tool. (have fun hitting trickshots with this)
+
+* Tap the "Right Ctrl" key to open the weather and time control menu. (just cool to have for when you want to listen to rain and chill or just need it to be a specific time for a screenshot)
+
+* Tap the "Z" key to undo actions taken by the Block Zapper. (useful if you made a mistake)
+
+* Tap the "B" key while hovering over an item, then hover over another item in your hotbar and tap it again to set up a slot bind. To activate this slot bind//quick swap, hover over any of the two items and shift click it. (very useful in many cases, especially in Dungeons)
+
+* Tap the "Right ALT" key to open the personal notebook. (useful for writing notes, todos, and coordinates)
+
+* You can use the "WASD" keys to play the Snake/PlantBoy Advance game. (better than mouse clicks for more control)
+
+* Bingo players have a useful task display which can be toggled by holding the "SkyBlock Menu" item and tapping "Shift" when in hand. (useful to view progress without having to type /bingo)
+
+* You can hold the "Left ALT" key to peek at the chat and use the Scroll Wheel to scroll up while being able to move. (make sure to scroll back down or it will stay scrolled up)
+
+* To get animated eyes while using Detailed Animations, disable the Detailed Animations resource pack and enable the Detailed Animations x Just Expressions one, and then follow [this](https://www.youtube.com/watch?v=S483mATaL2c) guide.
+
+* To get animated eyes while using Fresh Animations Player Extensions, enable the "FA+Player-vJE" resource pack on top, and then follow [this](https://www.youtube.com/watch?v=S483mATaL2c) guide.
+
+* Tap the "Right Shift" key to open the emote wheel. (there are 80 emotes to have fun with, other modpack users can also see your emotes)
+
+* Tap the number keybinds to swap armor sets in wardrobe, and even upgrade Chocolate Factory workers. (useful for quickly swapping sets or upgrading factory workers)
+
+* Tap the "A" and "D" key to switch pages in the wardrobe and pets menus. (useful for quickly accessing sets and pets)
+
+* The BetterF3 mod was configured in a way to be as minimal as possible. If you want it to have more modules, you'll have to go delete the config file to reset it. `%appdata% ➞ PrismLauncher ➞ instances ➞ ALAND's Immersive Hypixel SkyBlock 1.21.x ➞ .minecraft ➞ config ➞ Delete betterf3.json`
 
 * If you play on a potato, try disabling some/all resource packs, deleting the Roughly Enough Items and REI Search Bar Calculations mod, and further lowering your graphical settings. P.S. Lag during game startup is to be expected, just give it a minute or two to load everything.
 
 * VSync is turned on to prevent screen tear artefacts and reduce resource usage, ensuring a smooth experience. You can disable it in the general Video Settings and by configuring the Dynamic FPS mod to turn it off everywhere.
 
-* For Prism users, make sure you select the correct Java version and dedicate at least 4GB of RAM.
+* Make sure you select the correct Java version and dedicate at least 4GB of RAM.
 
 * If you plan on using the Hypixel+ resource pack, then put this inside the JVM arguments field: **-Xss4M**
 
