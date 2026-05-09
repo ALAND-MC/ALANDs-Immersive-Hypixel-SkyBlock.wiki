@@ -6,13 +6,13 @@
 
 * Tap the "G" key while hovering over an item with your mouse to look it up on ah/bz. Works for the Museum Overlay too! (very useful for when you want to buy/sell something or just look up the price)
 
-* Tap the "X" key to quickly warp to a plot with a pest in the Garden. (very useful for killing pests quickly)
+* Tap the "X" key to quickly warp to a plot with a pest in the Garden. (very useful for killing pests quickly, can be disabled in SkyHanni)
 
-* Tap the "V" key to quickly set your spawn/home in the Garden. (use this while farming before warping to kill pests to get back to farming quickly)
+* Tap the "V" key to quickly set your spawn/home in the Garden. (use this while farming before warping to kill pests to get back to farming quickly, can be disabled in SkyHanni)
 
-* Tap the "B" key to quickly warp back to your spawn/home you just set in the Garden via the keybind above. (especially useful when you're in a contest or just farming)
+* Tap the "B" key to quickly warp back to your spawn/home you just set in the Garden via the keybind above. (especially useful when you're in a contest or just farming, can be disabled in SkyHanni)
 
-* Tap the "N" key to warp to your Barn while in the Garden. (serves as a backup keybind if you've set your home elsewhere in the Garden)
+* Tap the "N" key to warp to your Barn while in the Garden. (serves as a backup keybind if you've set your home elsewhere in the Garden, can be disabled in SkyHanni)
 
 * Tap the "F" key to quickly accept a visitor's offer while in the Garden.
 
@@ -24,29 +24,17 @@
 
 * Tap the "R" key to repeat the most recent fusion in the fusion machine, and "T" to confirm it. (this allows for very fast fusing)
 
-* Hold the "F" key to inspect/do tricks with your weapon/tool. (have fun hitting trickshots with this)
-
 * Tap the "Right Ctrl" key to open the weather and time control menu. (just cool to have for when you want to listen to rain and chill or just need it to be a specific time for a screenshot)
 
 * Tap the "Z" key to undo actions taken by the Block Zapper. (useful if you made a mistake)
 
 * Tap the "B" key while hovering over an item, then hover over another item in your hotbar and tap it again to set up a slot bind. To activate this slot bind//quick swap, hover over any of the two items and Shift Click it. (very useful in many cases, especially in Dungeons)
 
-* Tap the "Right ALT" key to open the personal notebook. (useful for writing notes, todos, and coordinates)
-
 * Tap the "X" key to quickly accept Trevor the Trapper's tasks and warp back to him while in the Mushroom Desert. (useful for grinding Pelts)
 
 * You can use the "WASD" keys to play the Snake/PlantBoy Advance game. (better than mouse clicks for more control)
 
-* Bingo players have a useful task display which can be toggled by holding the "SkyBlock Menu" item and tapping "Shift" when in hand. (useful to view progress without having to type /bingo)
-
 * You can hold the "Left ALT" key to peek at the chat and use the Scroll Wheel to scroll up while being able to move. (make sure to scroll back down or it will stay scrolled up)
-
-* To get animated eyes while using Detailed Animations, disable the Detailed Animations resource pack and enable the Detailed Animations x Just Expressions one, then follow [this](https://www.youtube.com/watch?v=S483mATaL2c) guide.
-
-* To get animated eyes while using Fresh Animations Player Extensions, enable the "FA+Player-vJE" resource pack on top, then follow [this](https://www.youtube.com/watch?v=S483mATaL2c) guide.
-
-* Tap the "Right Shift" key to open the emote wheel. (there are 80 emotes to have fun with, other modpack users can also see your emotes)
 
 * Tap the number keys to swap armor sets in the Wardrobe and upgrade Chocolate Factory workers. (useful for quickly swapping sets or upgrading factory workers)
 
