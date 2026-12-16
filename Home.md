@@ -32,7 +32,7 @@
 
 * Tap the "S" key to repeat the most recent fusion in the fusion machine, and "D" to confirm it. (this allows for very fast fusing)
 
-* Tap the "Right Ctrl" key to open the weather and time control menu. (just cool to have for when you want to listen to rain and chill or just need it to be a specific time for a screenshot)
+* Tap the "Right Ctrl" key to open the weather and time control menu. [IMMERSIVE MODPACK ONLY] (just cool to have for when you want to listen to rain and chill or just need it to be a specific time for a screenshot)
 
 * Tap the "B" key while hovering over an item, then hover over another item in your hotbar and tap it again to set up a slot bind. To activate this slot bind//quick swap, hover over any of the two items and Shift Click it. (very useful in many cases, especially in Dungeons)
 
